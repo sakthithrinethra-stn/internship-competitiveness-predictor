@@ -1,47 +1,39 @@
-# Internship Competitiveness Predictor (Machine Learning Project)
+# Internship Competitiveness Predictor
 
-## 📌 Project Overview
-This project is a machine learning classification model that predicts a student's internship competitiveness level based on academic performance and skill-based features.
+## Overview
 
-The goal is to understand the complete ML workflow including data generation, preprocessing, model training, and evaluation.
+This project predicts a student's internship competitiveness based on academic performance and skill-related features using a machine learning model.
 
----
+## Features
 
-## 📊 Problem Statement
-Students are classified into:
+* Loads student data from a CSV file
+* Trains a machine learning classifier
+* Predicts internship competitiveness categories
+* Evaluates model performance
 
-- Highly Competitive  
-- Competitive  
-- Needs Improvement  
+## Technologies Used
 
-based on the following features:
-- CGPA  
-- Projects Completed  
-- DSA Score  
-- Internships Completed  
-- Aptitude Score  
+* Python
+* pandas
+* scikit-learn
+* matplotlib
 
----
+## Project Structure
 
-## ⚙️ Tech Stack
-- Python  
-- Pandas  
-- Scikit-learn  
-- Matplotlib  
-- Seaborn  
+* `data/internship_data.csv` – Dataset
+* `main.py` – Model training and prediction
+* `requirements.txt` – Python dependencies
 
----
+## How to Run
 
-## 🔄 Workflow
-- Data Generation (synthetic rule-based data)  
-- Data Preprocessing  
-- Model Training (Random Forest Classifier)  
-- Evaluation (Accuracy + Confusion Matrix)  
+1. Activate the virtual environment.
+2. Install dependencies:
 
----
+   ```
+   pip install -r requirements.txt
+   ```
+3. Run the project:
 
-## 🚀 How to Run
-
-```bash
-python generate_data.py
-python main.py
+   ```
+   python main.py
+   ```
